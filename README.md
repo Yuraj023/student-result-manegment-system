@@ -3,9 +3,9 @@
 A working Servlet/JSP/JDBC mini-project compatible with **GlassFish 8 (Jakarta EE 10)**.
 
 ## Tech Stack
-- Java 17, Maven
+- Java 23, this is web application 
 - Jakarta Servlet 6.0, JSP 3.1, JSTL 3 (jakarta.tags)
-- MySQL 8 (mysql-connector-j 8.3)
+- MySQL 8 (mysql-connector-j 9.4.0)
 
 ## Run (GlassFish 8 in NetBeans)
 1) Import DB
